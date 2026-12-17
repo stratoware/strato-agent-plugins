@@ -24,7 +24,7 @@ You can also type:
 Use $strato to update the architecture for this product to reflect the new acquisition service.
 ```
 
-Select **Strato Design Sync** or **Strato Verification Sync** from the same slash menu, or type `$strato-design-sync` or `$strato-verification-sync`. These establish or reconcile designs and verification coverage with Strato. Work through open questions in chat, then confirm the proposed plan. All three skills summarize confirmed Strato changes in `.strato/sync-history.json`.
+Select **Strato Design Sync** or **Strato Verification Sync** from the same slash menu, or type `$strato-design-sync` or `$strato-verification-sync`. Review discrepancies and coverage gaps in chat and choose what to address. Resolve open questions and confirm the proposed plan to apply it.
 
 ## 4. Update the plugin
 

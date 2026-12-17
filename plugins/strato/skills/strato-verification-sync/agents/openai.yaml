@@ -1,4 +1,4 @@
 interface:
   display_name: "Strato Verification Sync"
-  short_description: "Establish or reconcile Strato verification coverage"
-  default_prompt: "Use $strato-verification-sync to assess this project's verification baseline with Strato, work through open questions, and agree a plan for tests, procedures, and Test Cases."
+  short_description: "Compare verification coverage with Strato"
+  default_prompt: "Use $strato-verification-sync to compare this project's tests and procedures with Strato specifications and Test Cases. Show discrepancies and coverage gaps and recommend what to address."

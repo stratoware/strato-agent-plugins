@@ -1,6 +1,6 @@
 {
   "name": "strato",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "license": "MIT",
   "repository": "https://github.com/stratoware/strato-agent-plugins",
   "description": "Work with Strato DHF records and sync designs and verification coverage.",
@@ -17,8 +17,8 @@
     "capabilities": [],
     "defaultPrompt": [
       "Use $strato to show the requirements for this product.",
-      "Use $strato-design-sync to reconcile this project with its Strato specifications and designs.",
-      "Use $strato-verification-sync to reconcile tests and procedures with Strato and agree a verification plan."
+      "Use $strato-design-sync to compare this project with Strato specifications and designs for accuracy and coverage.",
+      "Use $strato-verification-sync to check local tests, procedures, and Strato Test Cases for discrepancies and coverage gaps."
     ]
   }
 }

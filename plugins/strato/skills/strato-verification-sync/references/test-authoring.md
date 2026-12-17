@@ -6,7 +6,7 @@ Compare existing tests and procedures with the intended behavior in the linked s
 
 A Test Case should make its purpose, setup, relevant configuration and conditions, actions, and measurable expected results clear enough for a reviewer to understand what would pass or fail. Put shared fixtures and prerequisites in setup. Include boundary and fault conditions where the specification calls for them. Ask for missing limits or test conditions instead of inventing them.
 
-Group manual and bench procedures by a coherent verification purpose. For automated tests, use the suite/case and leaf/step conventions in [GitHub mapping and results](github-results.md), even when result export is deferred. Keep each check's action and expected result explicit. Procedure details may identify equipment, component models, addresses, or measurements when needed to perform the test; specifications remain focused on required behavior.
+Group manual and bench procedures by verification purpose. When no product convention or user preference applies, consider Inspection, Hardware Testing, Analysis, Software Testing (Unit and Integration), and System Testing. Reuse equivalent folders. For automated tests, use the suite/case and leaf/step conventions in [GitHub mapping and results](github-results.md), even when result export is deferred. Keep each check's action and expected result explicit. Include equipment, models, addresses, or measurements needed to perform the test.
 
 ## Write Test Cases
 

@@ -53,7 +53,7 @@ Changing plugin versions does not undo Strato records, authored tests, or projec
 
 ## Duplicate skills
 
-If you previously installed the skills individually, remove those standalone installations after validating the plugin. Keep your project's `.strato` history and test mappings.
+If you previously installed the skills individually, remove those standalone installations after validating the plugin. Keep your project's folder preferences and test mappings in `.strato`.
 
 ## Permissions
 
@@ -62,24 +62,13 @@ If you previously installed the skills individually, remove those standalone ins
 | Read DHF records              | `dhf:records:read`      |
 | Write DHF development records | `dhf:development:write` |
 
-The write scope covers Software, Hardware, and Labeling Specifications, Design Elements and their links, Test Cases, and Test Runs. Mechanical requirements use Hardware Specification records.
+The write scope covers Software, Hardware, and Labeling Specifications, Design Elements and their links, Test Cases, and Test Runs. Mechanical requirements use Hardware Specification records. Check the connected server for support for Applicable Standards / Regulations and updates to existing Product Requirements.
 
 Although the server's write permission includes Test Runs, the verification skill does not execute tests or create, update, or complete Test Runs.
 
-## Sync history
+## Sync scope and results
 
-All three skills keep findings, questions, decisions, and plans in chat. After applying selected Strato changes and confirming the results, they append one entry to `.strato/sync-history.json`. Each entry contains only a timestamp and a short summary of confirmed Strato changes, for example:
-
-```json
-[
-  {
-    "timestamp": "2026-09-27T20:00:00Z",
-    "summary": "Controller: imported the interface specifications and linked their designs."
-  }
-]
-```
-
-Missing or empty history means first sync. Each review compares the current repo with current Strato records, including any unfinished work. Reviews, local-only edits, and failed or unconfirmed writes do not add events. Partial completion is recorded as partial.
+Each sync compares current Strato records with the project and supplied materials in both directions. Findings, recommendations, and confirmed changes appear in chat. To resume interrupted work, the skills check current records and pending changes to identify what remains.
 
 ## Verification mappings and results
 

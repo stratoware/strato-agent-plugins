@@ -1,9 +1,15 @@
 # Design Element authoring
 
-Design Elements explain the technical solution and architecture in more depth than the linked specifications. Describe the relevant component responsibilities, interfaces, data or signal flow, mechanisms, and design choices with their rationale. Add the detail needed to understand how the requirements are realized; avoid repeating the specifications or cataloguing every source file and implementation detail.
+Keep each Design Element high level. Usually two short paragraphs and one focused diagram are enough.
 
-Normally use a couple of short paragraphs and one focused diagram. An architectural overview may need modestly more explanation to cover system boundaries and subsystem interactions. Use Markdown and fenced Mermaid for diagrams, or supported engineering artifacts where appropriate. Keep the diagram focused on technical structure or behavior.
+Explain the design choice and why it meets the linked Specifications. Then describe how the main components interact across the relevant interfaces. Use a fenced Mermaid diagram or a supported engineering drawing to show the structure, sequence, or signal flow that best explains the design.
 
-Use code, schematics, drawings, and technical documentation as design evidence. When repository documents mix engineering content with delivery planning, extract only the supported technical design. Exclude implementation status, completion percentages, schedules, milestones, release slices, roadmaps, to-do lists, backlogs, task ownership, and development sequencing from Design Element titles, descriptions, and diagrams. Report alignment findings in chat and handle any selected delivery work through the agreed project workflow.
+Group related design choices around one technical concern. Link the Software and Hardware Specifications the design implements so a shared solution is explained once. Add implementation detail only where it explains an essential design choice or the user requests it. Omit file inventories, repeated requirements, project plans, and delivery status.
 
-Organize Design Elements around coherent technical concerns, not repository planning documents or release increments. A design may explain several specifications; link the relevant records rather than duplicating the explanation. Do not infer technical decisions from task labels or fill missing design detail with guesses. Raise unresolved design questions in chat.
+Ground the text and diagram in code, schematics, drawings, or technical documentation. Keep alignment findings and open questions in chat. Ask about missing rationale instead of guessing.
+
+## Architecture overview
+
+Use a Design Element as the system architecture document. It gives readers an overview before they explore individual designs. Look for an existing overview by content, regardless of title or folder. Flag a missing or inaccurate overview during review. Draft or revise it when requested or selected.
+
+Show the system boundary, external interfaces, major subsystems, and main data or signal flows in one diagram. Explain each subsystem’s responsibilities and the constraints that shaped the architecture. Allow a little more space for interactions and trade-offs when needed. Leave component-specific decisions in the individual Design Elements.
