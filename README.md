@@ -5,8 +5,8 @@ Work with your Strato Design History File from Codex, Claude, or Claude Code. Ma
 | Skill | Purpose |
 | --- | --- |
 | `/strato` | Find, explain, create, update, or link DHF records. Add your direction when invoking it. |
-| `/strato-design-sync` | Establish a Strato baseline or reconcile the repo and Strato specifications and designs in both directions. |
-| `/strato-verification-sync` | Establish or reconcile tests, procedures, and Strato Test Cases; optionally prepare GitHub result reporting. |
+| `/strato-design-sync` | Find outdated or incorrect specifications and designs, deviations from required behavior, missing implementations, and undocumented functionality. |
+| `/strato-verification-sync` | Compare tests and procedures with Strato specifications and Test Cases. Optionally prepare GitHub result reporting. |
 
 ## Get started
 
@@ -27,10 +27,10 @@ The public repository contains release snapshots. Development history is maintai
 ## What to expect
 
 1. Invoke **Strato** with a direction, or choose a dedicated sync skill for a systematic comparison.
-2. Work through the sync skill's questions in chat and review the proposed plan. On first sync, this includes improving existing Strato records and structure where needed.
-3. Confirm the plan to apply it, or request a specific edit directly. Strato changes follow your permissions and normal review process.
+2. Review the findings, evidence, and recommendations in chat. Choose what to address, then work through open questions and review the plan.
+3. Confirm the plan to apply it, or request a specific edit directly. The skill reports confirmed changes in chat. Strato changes follow your permissions and normal review process.
 
-Sync skills inspect the current folder and available Strato records and present findings in chat. Confirmed Strato changes are summarized in `.strato/sync-history.json`. Verification sync does not execute tests or write Test Runs.
+Each sync compares the current project and supplied materials with current Strato records. Verification sync does not execute tests or write Test Runs.
 
 ## More information
 

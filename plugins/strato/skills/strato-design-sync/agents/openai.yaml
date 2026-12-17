@@ -1,4 +1,4 @@
 interface:
   display_name: "Strato Design Sync"
-  short_description: "Reconcile engineering work with Strato DHF designs"
-  default_prompt: "Use $strato-design-sync to reconcile this project with its Strato specifications and detailed design."
+  short_description: "Check design accuracy and implementation coverage"
+  default_prompt: "Use $strato-design-sync to compare this project with Strato. Report outdated or incorrect records, deviations from specifications, missing or partial implementations, and undocumented functionality. Recommend what to address."

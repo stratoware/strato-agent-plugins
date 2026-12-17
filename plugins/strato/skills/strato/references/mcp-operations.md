@@ -1,6 +1,6 @@
 # Shared Strato MCP operations
 
-MCP server aliases vary; discover tools by capability/name.
+Discover tools by capability. Check the connected server's schemas for the record types, fields, and operations it supports. Keep IDs, revisions, links, and attachments scoped to the selected product.
 
 | Capability | Current tool contract |
 | --- | --- |
@@ -15,20 +15,18 @@ MCP server aliases vary; discover tools by capability/name.
 
 ## Apply writes
 
-Read affected records, including pending changes, before writing. Preserve unrelated content and links. All four write tools accept 1–100 entries, including a single change. Keep record boundaries intact when splitting work into batches. Create dependencies first and use their returned IDs in later calls.
+Read affected records and links, including pending changes, before writing. Preserve unrelated content, diagrams, and attachments. The bulk writes above accept 1–100 entries. Use smaller batches for large records. Create dependencies first, then copy the returned IDs exactly, including leading zeros. Use titles for proposed records until Strato assigns IDs.
 
-For imports, preserve source IDs unchanged in `external_reference_id` where applicable, without adding prefixes or repeating them in titles. Keep descriptions focused on the record's engineering content; discuss source citations and import or review status in chat.
+For Specifications and Design Elements, set `external_reference_id` only from an ID the user or source supplied. Preserve it exactly and keep it out of titles. Use the Strato ID for record operations. Keep provenance, import status, and review caveats in chat.
 
-Folder tools cover Software, Hardware, and Labeling Specifications, Design Elements, and Test Cases. Batch needed root folders, then children using returned parent IDs. Create records directly in their intended `target_folder_id`. Moves preserve content and links; positions apply after earlier moves in the batch.
+For supported folder categories, batch needed root folders, then children using returned parent IDs. Create records directly in their intended `target_folder_id`. Moves preserve content and links. Positions apply after earlier moves in the batch.
 
 Creates and moves are ordered and non-atomic. Inspect every receipt: `created` or `moved` confirms a saved change, `unknown` needs reconciliation, and `not_attempted` was not sent to the write service. Updates are atomic: a stale revision or invalid entry rejects the whole batch. After a timeout or lost response, let the outstanding request settle and reread Strato, including pending changes, before deciding what remains. External reference IDs help matching but do not prevent duplicates.
 
 For sparse updates, omit untouched fields. Supplied relationship lists are complete replacements for that category, not additions; merge intended additions with the current list. `[]` clears the category. Do not send null to preserve a value. Other users can edit governed relationships from reciprocal endpoints; reread both sides before a replacement because a record revision alone does not cover those changes.
 
-Read-only access uses `dhf:records:read`. The `dhf:development:write` scope covers Software, Hardware, and Labeling Specifications, Design Elements and their links, Test Cases, and Test Runs. This does not grant lifecycle acceptance, release, or changes to User Needs, Product Requirements, or risks. Each skill's scope may be narrower than the server permission.
+Reads require `dhf:records:read`. Development writes require `dhf:development:write`. Check create and update support separately. Keep User Needs and risks read-only. Respect the user's selected scope and the skill's limits even when the server offers broader access. Acceptance and release remain separate decisions.
 
-## Confirm and record the outcome
+## Confirm the outcome
 
-Read back changed records and describe their actual state in chat. A successful governed write may still await human review; do not infer acceptance when it is not exposed.
-
-After confirmed Strato changes, append one event to `.strato/sync-history.json`, preserving previous entries. Each new event contains only `timestamp` and a short, product-specific `summary` of confirmed changes, including partial progress. Questions, decisions, and plans stay in chat, except explicitly selected organizing principles recorded as described in the folder guidance. Reviews and local-only changes add no event.
+Read back the saved records and affected relationships. Summarize the outcome by public ID and title, including unfinished work and any material inconsistencies. A successful governed write may still await human review. Report acceptance only when Strato exposes it.

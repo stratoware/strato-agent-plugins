@@ -6,14 +6,14 @@ Start with the existing documented requirements and designs. Preserve each ident
 
 Inventory every requirement in the selected scope and compare it with current Strato records, implementation, and upstream intent. Use the source document and section to distinguish entries when IDs repeat. Account for each item as new, changed, already present, unresolved, or excluded with a reason. Propose consolidation separately from importing the baseline.
 
-Before import, assess the source against Strato's specification-authoring guidance for style, structure, verifiability, and the boundary between specifications and design. Recommend needed source improvements, including clearer wording, splitting independent obligations, and separating technical design explanations into linked Design Elements. Keep required behavior and supported constraints in specifications; extract and condense designs according to [Design Element authoring](../../strato/references/design-elements.md).
-
-Use concise noun-phrase titles and verifiable “shall” requirements, preserving the intended meaning and correcting obsolete details where evidence supports the change. Follow the import field guidance in [shared MCP operations](../../strato/references/mcp-operations.md).
-
-Treat missing traceability separately from unclear requirement wording. Where governance permits, import a usable draft and identify its missing parent or risk links. Keep unresolved items separate so ready work can proceed.
+Assess source records against [Writing Strato records](../../strato/references/record-authoring.md). Recommend improvements and distinguish missing traceability from unclear wording.
 
 ## Recommend or apply the import
 
-Summarize the proposed import by logical group, with source and ready counts, key corrections, folder placement, and decisions needed. Show individual record details where needed for a decision or when requested. Apply the agreed items using [MCP operations](mcp-operations.md). An already approved import needs no repeat confirmation. Editing local documents is separate work.
+Summarize the proposed import by logical group, with source and ready counts, key corrections, folder placement, and decisions needed. Show individual record details where needed for a decision or when requested.
+
+Preserve the intended meaning and correct obsolete details where evidence supports the change. Condense technical designs using [Design Element authoring](../../strato/references/design-elements.md). Follow the import field guidance in [shared MCP operations](../../strato/references/mcp-operations.md).
+
+Apply the agreed items using [MCP operations](mcp-operations.md). An already approved import needs no repeat confirmation. Flag missing parent or risk links. Where the agreed import and governance allow incomplete drafts, preserve usable source records and identify outstanding links. Continue with ready items while other questions remain open. Editing local documents is separate work.
 
 For interrupted imports, compare current source and Strato records, including pending changes, before continuing. Read back results and reconcile them against the full source inventory to establish what remains.

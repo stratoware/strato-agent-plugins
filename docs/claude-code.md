@@ -39,7 +39,7 @@ To reconcile designs or verification coverage with Strato, use one of the sync w
 /strato:strato-verification-sync
 ```
 
-Add a product name or scope if needed. Work through open questions in chat, then confirm the proposed plan. All three skills summarize confirmed Strato changes in `.strato/sync-history.json`.
+Add a product name or scope if needed. Review discrepancies and coverage gaps in chat and choose what to address. Resolve open questions and confirm the proposed plan to apply it.
 
 ## 4. Update the plugin
 

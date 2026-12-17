@@ -1,5 +1,11 @@
 # Release notes
 
+## 0.3.4
+
+- Design and verification sync check for outdated or incorrect information and missing coverage in both directions. Review the findings and choose what to address, or ask for a specific change directly.
+- All three skills report confirmed changes in chat and no longer read or write a local sync log.
+- Use a Design Element for the architecture overview. Keep individual designs concise, usually two short paragraphs and a diagram. Follow shared guidance for measurable Specifications and their links to Product Requirements and Test Cases.
+
 ## 0.3.3
 
 - Add Claude repository installation instructions and a shared plugin update guide. Skill behavior is unchanged.
